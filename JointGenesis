@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joint Genesis | Advanced Natural Joint Support Formula</title>
+    <meta name="description" content="Discover Joint Genesis: Doctor-developed natural formula with BioCell Collagen and Hyaluronic Acid for joint comfort and mobility.">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #10b981;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+            --accent: #f59e0b;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        
+        body {
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: var(--light);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 28px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+        }
+        
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--secondary);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 50px;
+            font-weight: 600;
+            transform: rotate(5deg);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            color: var(--dark);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--gray);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+        }
+        
+        .btn-accent:hover {
+            background: #e67e22;
+        }
+        
+        /* Benefits Section */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        .section-title p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 40px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .benefit-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            background: #f1f5f9;
+        }
+        
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 50px;
+        }
+        
+        .step {
+            width: 250px;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+        
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 20px;
+        }
+        
+        /* Ingredients */
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .ingredient-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .ingredient-content {
+            padding: 25px;
+        }
+        
+        .ingredient-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            color: var(--primary-dark);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: #f1f5f9;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .testimonial-text::before {
+            content: """;
+            font-size: 4rem;
+            color: var(--primary);
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            left: -15px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-details {
+            margin-left: 15px;
+        }
+        
+        .author-name {
+            font-weight: 600;
+        }
+        
+        /* Pricing */
+        .pricing-options {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 12px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            border: 2px solid #e2e8f0;
+            position: relative;
+        }
+        
+        .most-popular {
+            border-color: var(--primary);
+            transform: scale(1.03);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin: 20px 0;
+        }
+        
+        .price-desc {
+            color: var(--gray);
+            margin-bottom: 25px;
+        }
+        
+        .features {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+        
+        .features li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .features li::before {
+            content: "✓";
+            color: var(--secondary);
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+        }
+        
+        /* FAQ */
+        .faq {
+            background: #f1f5f9;
+        }
+        
+        .accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .accordion-item {
+            background: white;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .accordion-header {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+        
+        .accordion-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .accordion-content.active {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        /* Guarantee */
+        .guarantee {
+            text-align: center;
+            padding: 40px 0;
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border-radius: 12px;
+            margin: 50px 0;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 30px;
+            padding-right: 20px;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-content {
+                flex-direction: column;
+            }
+            
+            .hero-text, .hero-image {
+                width: 100%;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .pricing-options {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .pricing-card {
+                width: 100%;
+            }
+        }
+        
+        /* 2025 Design Trends */
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            font-weight: 700;
+        }
+        
+        .micro-interactions {
+            transition: all 0.3s ease;
+        }
+        
+        .floating-elements {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="logo-icon">🦴</span>
+                <span>JointGenesis</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Experience Freedom of Movement with <span class="gradient-text">Joint Genesis</span></h1>
+                <p>Doctor-developed formula featuring BioCell Collagen® and Mobilee® Hyaluronic Acid to support joint comfort, flexibility, and mobility.</p>
+                <a href="https://2cf2dc8fr159hwxa-92qqcqz9s.hop.clickbank.net" class="btn">Try Joint Genesis Now</a>
+            </div>
+            <div class="hero-image">
+                <div class="hero-badge glass-effect">NEW FORMULA</div>
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAwIiBoZWlnaHQ9IjUwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZTVlNWU1Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzg4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkpvaW50IEdlbmVzaXMgUHJvZHVjdDwvdGV4dD48L3N2Zz4=" alt="Joint Genesis Supplement" width="400" class="floating-elements">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Joint Genesis?</h2>
+                <p>Our scientifically-backed formula targets the root causes of joint discomfort</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">🔬</div>
+                    <h3>Clinically Studied Ingredients</h3>
+                    <p>Features BioCell Collagen®, shown in studies to support joint comfort and mobility.</p>
+                </div>
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>100% Natural Formula</h3>
+                    <p>No artificial additives, fillers, or preservatives. Non-GMO and gluten-free.</p>
+                </div>
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Fast-Acting Relief</h3>
+                    <p>Many users report noticeable improvements in joint comfort within weeks.</p>
+                </div>
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">👍</div>
+                    <h3>Doctor Developed</h3>
+                    <p>Created by medical professionals specializing in joint health and mobility.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How Joint Genesis Works</h2>
+                <p>Our triple-action approach targets joint health from multiple angles</p>
+            </div>
+            <div class="steps">
+                <div class="step micro-interactions">
+                    <div class="step-number">1</div>
+                    <h3>Lubricates</h3>
+                    <p>Hyaluronic acid helps replenish joint fluid for smoother movement.</p>
+                </div>
+                <div class="step micro-interactions">
+                    <div class="step-number">2</div>
+                    <h3>Nourishes</h3>
+                    <p>BioCell Collagen provides building blocks for cartilage health.</p>
+                </div>
+                <div class="step micro-interactions">
+                    <div class="step-number">3</div>
+                    <h3>Protects</h3>
+                    <p>Powerful antioxidants help combat oxidative stress in joints.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Key Ingredients</h2>
+                <p>Powered by science-backed components for optimal joint support</p>
+            </div>
+            <div class="ingredients-grid">
+                <div class="ingredient-card micro-interactions">
+                    <div class="ingredient-content">
+                        <h3>BioCell Collagen®</h3>
+                        <p>A clinically studied collagen complex that supports cartilage tissue, joint comfort, and mobility.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card micro-interactions">
+                    <div class="ingredient-content">
+                        <h3>Mobilee® Hyaluronic Acid</h3>
+                        <p>Helps replenish synovial fluid to lubricate joints and support shock absorption.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card micro-interactions">
+                    <div class="ingredient-content">
+                        <h3>Boswellia Serrata Extract</h3>
+                        <p>Traditional herb known for its ability to support joint comfort and flexibility.</p>
+                    </div>
+                </div>
+                <div class="ingredient-card micro-interactions">
+                    <div class="ingredient-content">
+                        <h3>Black Pepper Extract</h3>
+                        <p>Enhances bioavailability of other ingredients for better absorption.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Real Customer Experiences</h2>
+                <p>Hear from people who have tried Joint Genesis</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card micro-interactions">
+                    <div class="testimonial-text">
+                        "After just one month, my knee stiffness has significantly improved. I can now take walks without discomfort!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-details">
+                            <div class="author-name">Margaret T., 68</div>
+                            <div class="author-title">Verified Customer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card micro-interactions">
+                    <div class="testimonial-text">
+                        "As a former athlete, my joints have taken a beating. Joint Genesis has helped me stay active and mobile."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-details">
+                            <div class="author-name">Robert J., 59</div>
+                            <div class="author-title">Verified Customer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card micro-interactions">
+                    <div class="testimonial-text">
+                        "I've tried countless supplements, but this is the first one that actually made a noticeable difference."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-details">
+                            <div class="author-name">Susan M., 64</div>
+                            <div class="author-title">Verified Customer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Choose Your Package</h2>
+                <p>Select the option that works best for your needs</p>
+            </div>
+            <div class="pricing-options">
+                <div class="pricing-card micro-interactions">
+                    <h3>1-Month Supply</h3>
+                    <div class="price">$49.95</div>
+                    <div class="price-desc">Perfect for trying Joint Genesis</div>
+                    <ul class="features">
+                        <li>30-day supply</li>
+                        <li>Free shipping</li>
+                        <li>Money-back guarantee</li>
+                    </ul>
+                    <a href="https://2cf2dc8fr159hwxa-92qqcqz9s.hop.clickbank.net" class="btn">Get Started</a>
+                </div>
+                <div class="pricing-card most-popular micro-interactions">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <h3>3-Month Supply</h3>
+                    <div class="price">$119.85</div>
+                    <div class="price-desc">$39.95 per bottle — Save 20%</div>
+                    <ul class="features">
+                        <li>90-day supply (3 bottles)</li>
+                        <li>Free shipping</li>
+                        <li>Money-back guarantee</li>
+                        <li>Free eBook on joint health</li>
+                    </ul>
+                    <a href="https://2cf2dc8fr159hwxa-92qqcqz9s.hop.clickbank.net" class="btn btn-accent">Get Started</a>
+                </div>
+                <div class="pricing-card micro-interactions">
+                    <h3>6-Month Supply</h3>
+                    <div class="price">$199.70</div>
+                    <div class="price-desc">$33.28 per bottle — Save 33%</div>
+                    <ul class="features">
+                        <li>180-day supply (6 bottles)</li>
+                        <li>Free shipping</li>
+                        <li>Money-back guarantee</li>
+                        <li>Free eBook on joint health</li>
+                        <li>Priority customer support</li>
+                    </ul>
+                    <a href="https://2cf2dc8fr159hwxa-92qqcqz9s.hop.clickbank.net" class="btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="guarantee">
+            <h2>90-Day Money-Back Guarantee</h2>
+            <p>We're confident you'll love Joint Genesis. If you're not completely satisfied with your results, simply return the bottles (even if empty) for a full refund, no questions asked.</p>
+        </div>
+    </section>
+
+    <section class="section faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">How quickly will I see results? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>Many users report noticing improvements in joint comfort and flexibility within 2-3 weeks. For optimal results, we recommend taking Joint Genesis consistently for at least 90 days.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">How do I take Joint Genesis? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>The recommended dosage is one scoop daily mixed with water or your favorite beverage. For best results, take consistently at the same time each day.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Is Joint Genesis safe? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>Yes, Joint Genesis is made with generally recognized as safe (GRAS) ingredients. However, if you have a medical condition or are taking medication, we recommend consulting with your healthcare provider before use.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">What makes Joint Genesis different? <span>+</span></div>
+                    <div class="accordion-content">
+                        <p>Unlike many joint supplements that only contain glucosamine and chondroitin, Joint Genesis features BioCell Collagen® and Mobilee® Hyaluronic Acid - two clinically studied ingredients that target multiple aspects of joint health.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ready to Reclaim Your Mobility?</h2>
+                <p>Join thousands of satisfied customers who have discovered the Joint Genesis difference</p>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://2cf2dc8fr159hwxa-92qqcqz9s.hop.clickbank.net" class="btn btn-accent" style="padding: 18px 40px; font-size: 1.2rem;">Try Joint Genesis Risk-Free Now</a>
+                <p style="margin-top: 15px; color: var(--gray);">90-Day Money Back Guarantee • Free Shipping on 3+ Bottles</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Joint Genesis</h3>
+                    <p>Advanced joint support formula with clinically studied ingredients for improved mobility and comfort.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Ingredients</a></li>
+                        <li><a href="#">Testimonials</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li>Email: support@jointgenesis.com</li>
+                        <li>Phone: 1-800-555-0123</li>
+                        <li>Hours: Mon-Fri, 9am-5pm EST</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Joint Genesis. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Accordion functionality
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                content.classList.toggle('active');
+                
+                const plusSign = header.querySelector('span');
+                plusSign.textContent = content.classList.contains('active') ? '−' : '+';
+            });
+        });
+
+        // Add to cart functionality (simplified)
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', (e) => {
+                if (button.textContent.includes('Get Started') || button.textContent.includes('Try Joint Genesis')) {
+                    e.preventDefault();
+                    // In a real implementation, this would add to cart
+                    // For now, just redirect to the payment link
+                    window.location.href = button.href;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
